@@ -1,8 +1,8 @@
 Welcome to the MOM6 wiki!
 
-$E=mc^2$
+$E=\frac{1}{2} mc^2 = \int_a^b f(x) dx$
 
-$$\int a = b$$
+$$E=\frac{1}{2} mc^2 = \int_a^b f(x) dx$$
 
 .. math::
 
