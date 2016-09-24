@@ -1,0 +1,11 @@
+Welcome to the MOM6 wiki!
+
+$E=mc^2$
+
+$$\int a = b$$
+
+.. math::
+
+   \\frac{ \\sum_{t=0}^{N}f(t,k) }{N}
+
+Equations?
