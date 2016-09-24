@@ -1,0 +1,24 @@
+Welcome to the MOM6 wiki!
+
+1/2 
+
+$E= \frac{1}{2} mc^{2} = \int_{a}^{b} f(x) dx$
+
+$$E=\frac{1}{2} mc^{2} = \int_{a}^{b} f(x) dx$$
+
+\[E=\frac{1}{2} mc^{2} = \int_{a}^{b} f(x) dx\]
+
+<math>E=\frac{1}{2} mc^{2} = \int_{a}^{b} f(x) dx</math>
+
+\[
+e^{i\pi} = -1
+\]
+
+\[
+\int_0^\infty e^{-x^2} dx = \frac{\sqrt{\pi}}{2}
+\]
+.. math::
+
+   \\frac{ \\sum_{t=0}^{N}f(t,k) }{N}
+
+Equations?
